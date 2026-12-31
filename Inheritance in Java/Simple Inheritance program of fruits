@@ -1,0 +1,30 @@
+class Fruits{
+    int i;
+    void colour(){
+        System.out.println("Mangoes are yellow in colour & also national fruit");
+        
+    }
+    class Guava{
+        int j;
+        void colour(){
+         System.out.println(" Guava is as protien rich fruit");
+        }
+        class example{
+            void display(){
+            Fruits f= new Fruits();
+            f.colour();
+                Guava g= f.new Guava();
+                g.colour();
+            }
+        }
+    }
+            public static void main(String args[]){
+                Fruits f= new Fruits();
+                 Fruits.Guava g= f.new Guava();
+                Fruits.Guava.example e= g.new example();
+                e.display();
+                
+            }
+        }
+    
+
