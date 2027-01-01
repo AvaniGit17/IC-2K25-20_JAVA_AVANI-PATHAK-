@@ -1,0 +1,31 @@
+
+class A {
+    int i, j;
+    void showij() {
+        System.out.println("i & j = " + i + " " + j);
+    }
+}
+class B extends A {
+    int k;
+    void showk() {
+        System.out.println("value of k = " + k);
+    }
+    void sum() {
+        System.out.println("sum = " + (i + j + k));
+    }
+}
+class Demo {
+    public static void main(String[] args) {
+        A a = new A();
+        B b = new B();
+        a.i = 10;
+        a.j = 20;
+        a.showij();
+        b.i = 17;
+        b.j = 8;
+        b.k = 1;
+        b.showk();
+        b.sum();
+        b.showij();
+    }
+}
